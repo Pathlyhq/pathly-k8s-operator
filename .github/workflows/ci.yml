@@ -27,3 +27,15 @@ jobs:
       - run: go run ./scripts/check_cover.go -profile=covinternal.txt -fail-under=100
       - run: go test ./... -count=1 -cover
       - run: go build -o bin/manager ./cmd/manager
+
+  # Every released version (manifest and vX.Y.Z tags) has its CHANGELOG.md section.
+  changelog:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: bash .github/scripts/check-changelog.sh
