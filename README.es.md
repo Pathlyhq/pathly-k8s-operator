@@ -84,7 +84,7 @@ Módulo: `github.com/pathlyhq/pathly-k8s-operator`
 | [Pathly product](https://pathlyhq.com) | [Pathly monitoring](https://pathlyhq.com) |
 ## Acerca de Pathly
 
-[Pathly](https://pathlyhq.com) es monitorización sintética para agencias y e-commerce: reproduce el recorrido del cliente, detecta un checkout roto antes de la llamada, y deja la prueba (captura, paso, runbook) lista para la factura. Producto: [pathlyhq.com](https://pathlyhq.com) · Desarrolladores: [pathlyhq.com/es/developers](https://pathlyhq.com/es/developers) · Precios: [pathlyhq.com/es/pricing](https://pathlyhq.com/es/pricing).
+[Pathly](https://pathlyhq.com) vigila cualquier sitio web: reproduce en un navegador real lo que hacen los visitantes (contacto, acceso, reserva, carrito), indica el paso que falla y guarda la prueba (captura, paso, qué hacer). Producto: [pathlyhq.com](https://pathlyhq.com) · Desarrolladores: [pathlyhq.com/es/developers](https://pathlyhq.com/es/developers) · Precios: [pathlyhq.com/es/pricing](https://pathlyhq.com/es/pricing).
 
 ## Autor
 
